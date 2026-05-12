@@ -7,7 +7,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const FOOTBALL_DATA_API_URL = "https://api.football-data.org/v4";
-const API_KEY = process.env.FOOTBALL_DATA_API_KEY;
+const API_KEY = process.env.FOOTBALL_DATA_API_KEY || "8f3cb2c1f6434549a648d8c8b8d4eed7";
 
 // simple in-memory cache
 const cache: { [key: string]: { data: any, timestamp: number } } = {};
